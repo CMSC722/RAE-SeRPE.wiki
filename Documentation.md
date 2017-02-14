@@ -1,5 +1,3 @@
-# Documentation
-
 ## Introduction
 
 Welcome to the root page for all our code documentation. Ultimately, we'd like to have a _page per Python source file_ -- and potentially, for more complicated source files, a page per function. The documentation should function as 1) a **readable introduction** to the component represented by the source file ("readable" in the sense that another student/developer could, by reading it, quickly -- and without headache -- come to understand the purpose of the component and the way it works), and 2) a **contract** describing in detail the input, output, and edge-case handling of every function that comprises that component.  
