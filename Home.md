@@ -1,4 +1,4 @@
-# Welcome
+## Welcome
 
 Welcome to the RAE-SeRPE wiki! This is where we'll keep:  
   
