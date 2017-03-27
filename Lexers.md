@@ -13,5 +13,5 @@ following URL: http://www.dabeaz.com/ply/ply.html#ply_nn1
 
 Our code base currently relies on two PLY lexers:
 
-- Dom Lexer
+- [Dom Lexer](https://github.com/CMSC722/RAE-SeRPE/wiki/Dom-Lexer)
 - Meth Lexer
