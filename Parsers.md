@@ -13,4 +13,4 @@ More information on the PLY module and how it works can be found at the followin
 ## Contents
 
 Our code base currently relies on only one parser:
-- Meth Parser
+- [Meth Parser](https://github.com/CMSC722/RAE-SeRPE/wiki/Meth-Parser)
