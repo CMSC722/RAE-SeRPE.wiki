@@ -8,3 +8,10 @@ All of our lexers are implemented in Python, using the **PLY** library PLY is a 
 
 More information on the PLY module and how it works can be found at the
 following URL: http://www.dabeaz.com/ply/ply.html#ply_nn1
+
+## Contents
+
+Our code base currently relies on two PLY lexers:
+
+- Dom Lexer
+- Meth Lexer
